@@ -1,0 +1,5 @@
+City,Record Type,Date,Temp / High (F),Low Temp (F),Condition,Humidity (%),Moonrise,Moonset
+Louisville,Current Weather,2026-05-14,64.0,,Clear,37.0,04:46 AM,06:34 PM
+Louisville,Forecast,2026-05-14,71.4,46.2,Sunny,,,
+Louisville,Forecast,2026-05-15,74.3,46.4,Sunny,,,
+Louisville,Forecast,2026-05-16,78.1,56.6,Moderate rain,,,
